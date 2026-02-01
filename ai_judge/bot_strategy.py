@@ -2,7 +2,7 @@
 Bot Strategy Module - Intelligent Move Selection for the Bot.
 
 This module implements strategic decision-making for the bot player.
-The bot analyzes player behavior and game state to maximize win probability.
+The bot analyzes player behavior on past actions and game state to maximize win probability.
 
 IMPORTANT: This module ONLY selects moves. It does NOT judge winners.
 The Judge layer remains separate and neutral.
